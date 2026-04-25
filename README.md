@@ -1,6 +1,6 @@
-What is a Computer?<br>
+&ensp;&ensp;&ensp;What is a Computer?<br>
 &ensp;&ensp;&ensp;A GSM phone is a mobile device that operates on the Global System for Mobile Communicationsa mobile 
-<bR>&ensp;&ensp;&ensp;device that operates on the Global System for Mobile Communications standard, a 2G digital 
+&ensp;&ensp;&ensp;device that operates on the Global System for Mobile Communications standard, a 2G digital 
 &ensp;&ensp;&ensp;technology designed for voice calls and text messaging (SMS). These phones use SIM cards to store user 
 &ensp;&ensp;&ensp;information, allowing for easy switching of devices and international roaming. GSM phones are widely used, 
 &ensp;&ensp;&ensp;particularly with carriers like AT&T and T-Mobile in the U.S. and internationally.
