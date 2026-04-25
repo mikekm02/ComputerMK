@@ -11,8 +11,8 @@
 &ensp;&ensp;&ensp;Data Usage: While optimized for voice, GSM supports basic data services through GPRS and EDGE.
 &ensp;&ensp;&ensp;Used with Prepaid Services: Often used with prepaid SIM cards to avoid long-term contracts.
 &ensp;&ensp;&ensp;Synonyms and Related Terms:
-2G phone
-SIM-based phone
-Unlocked phone (Commonly associated with GSM flexibility)
-Digital cellular phone
-GSM vs. CDMA:Unlike CDMA phones (historically used by Verizon and Sprint in the U.S.), which often lack SIM cards, GSM phones are easily identifiable by the presence of a SIM card slot.
+&ensp;&ensp;&ensp;2G phone
+&ensp;&ensp;&ensp;SIM-based phone
+&ensp;&ensp;&ensp;Unlocked phone (Commonly associated with GSM flexibility)
+&ensp;&ensp;&ensp;Digital cellular phone
+&ensp;&ensp;&ensp;GSM vs. CDMA:Unlike CDMA phones (historically used by Verizon and Sprint in the U.S.), which often lack SIM cards, &ensp;&ensp;&ensp;GSM phones are easily identifiable by the presence of a SIM card slot.
