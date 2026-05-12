@@ -16,14 +16,14 @@
 &ensp;&ensp;&ensp;Unlocked phone (Commonly associated with GSM flexibility)
 &ensp;&ensp;&ensp;Digital cellular phone
 &ensp;&ensp;&ensp;GSM vs. CDMA:Unlike CDMA phones (historically used by Verizon and Sprint in the U.S.), which often lack SIM cards, &ensp;&ensp;&ensp;GSM phones are easily identifiable by the presence of a SIM card slot.
-<br><br>Key uses of GSM phones include:1. Voice and Data
+<br><br>Key uses of GSM phones include:<br>1. Voice and Data
 &ensp;&ensp;&ensp;Communication: Providing clear digital voice calls
 &ensp;&ensp;&ensp;and text messaging (SMS).
-&ensp;&ensp;&ensp;2. Global Roaming:
+&ensp;&ensp;&ensp;<br>2. Global Roaming:
 &ensp;&ensp;&ensp;Allowing users to connect to different networks
 &ensp;&ensp;&ensp;worldwide using the same device.
-&ensp;&ensp;&ensp;3. Flexibility via
+&ensp;&ensp;&ensp;<br>3. Flexibility via
 &ensp;&ensp;&ensp;SIM Cards: Allowing subscribers to easily switch
-&ensp;&ensp;&ensp;phones or carriers by swapping the SIM card.4.
+&ensp;&ensp;&ensp;phones or carriers by swapping the SIM card.<br>4.
 &ensp;&ensp;&ensp;Internet Access: Offering basic mobile internet
 (GPRS/EDGE) for browsing and emails.
